@@ -1,0 +1,62 @@
+What is K8s :
+Kubernetes, often abbreviated as K8s, is an open-source container orchestration platform
+
+It helps automate the deployment, scaling, and management of containerized applications, enabling developers and DevOps teams to focus on building software rather than dealing with infrastructure complexities
+
+K8s is container orchestration platform
+container is the ephemeral means short life container can die and revive anytime..if there is lack of memory resources or some issue like image is not getting pulled.
+prblm 1: docker is install only on single host so the container which is there it is impacting each another and there is no other way to come up 
+prblm 2: somebody killed your container so app running inside the container will not accessible bcoz container got killed. so k8s provide the solution of auto healing without user manual intervention your container start itself.
+you cant always do docker ps or continues monitor 100s of container 
+prblm 3: docker is very minimalistic does not support enterprise level support means appln have load balance firewall
+prblm 4: support your application usually receiving 1000 of load but if there is any promotion and user request get increased and as soon as load get increased docker support to scale up myself
+1.by default k8s is a cluster, cluster is group of nodes so your work get distributed, suppose of the container consume 90% of memory k8s immediately put it other node because of its multiple node architecture. 
+2.k8s has replica set it always maintain the actual state of pods like k8s have HPA horizontally pods autoscaling its automatically scale up and scale down the pods when traffic get increased. 
+3. k8s fixed and manage the damage whenever the api server received signal the one of the container goes down it immediately roll out the new container
+4.k8s provide security
+K8s resolved the issue of container crash and scale up 
+
+K8s provides the auto healing and autoscaling using replicas features
+instead using server we are using orchestration tools called k8s
+group of server/nodes called cluster
+
+
+
+K8s architecture :
+
+consist of master node and worker node
+
+master node consist of api server, etcd, scheduler, control manager, cloud control manager
+worker node consist of kubelet, kube proxy and container runtime
+in k8s ur request always go through master node to worker node
+
+kubelet is responsible for creating the pods and make sure the pods are always running if your pods is get stop or is not running kubelet informed control manager that something is wrong. please restart the pods
+
+container runtime is responsible for creating container & the container.
+
+kube proxy basically provide networking like every pods that u creating it has to be allocated with ip address and has a load balancer capability. kube proxy responsible for generating ip address and providing load balancer.
+
+api server :its gateway for user request, all user request coming through api server and its expose k8s to external world. its take all request from external world.
+
+scheduler : will check where can pod request adjust , on which node pod can deploy and at what time according to that it will schedule the pods. 
+
+etcd : it is the key value storage. the entire cluster information is stored in etcd in object key value form.
+
+control manager : manage the controller to do autoscaling like maintaining the actual state and desired of pods.
+
+ 
+Deployment:
+Once u create deployment it will create a replica and replica will create a pods.
+we usually don't deployed pods we deploy deployment.
+auto healing implemented by replicas.
+
+Replica set: we can have multiple replicas.
+maintaining the pods status.
+replica set always maintain the actual state of pod with desire state. if any pods got delete it will automatically create the pod parallelly.
+
+Will always monitor the pods cpu or memory usage and if there is a threshold of any pod breach it will vertically scale the pods.
+pods : in deployment yml there were already desired pods mentioned.
+HPA : if the average cpu or memory usage breaches the threshold it will create new pods.
+so the system is highly available.
+
+

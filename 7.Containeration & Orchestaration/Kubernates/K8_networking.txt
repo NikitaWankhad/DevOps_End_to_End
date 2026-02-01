@@ -1,0 +1,27 @@
+
+
+CDN : act as the reverse proxy protect your system from hacker and cache the content delivery to user based on their location
+
+K8S networking:
+
+When a new container or pod is created, it doesn’t have a way to communicate over the network. That’s where CNI comes in. CNI assigns an IP address to each of the containers, and sets up the necessary network routes on the host. This allows the container to send and receive data over the network.
+
+﻿kindnet: the Container Network Interface (CNI) plugin, in charge of managing the network within the cluster.
+
+﻿kube-proxy: in charge of translating your Services into reachable objects via networking rules. 
+
+
+In Kubernetes, namespaces are like folders that help organize your resources (like pods, services, etc.). If you don’t set a namespace, Kubernetes uses the default one.
+
+display the contents of the file 10-kindnet.conflist, which is part of the CNI (Container Network Interface) configuration for a Kubernetes cluster—specifically one created using Kind (Kubernetes IN Docker).
+
+What this file is:
+It's a network configuration file used by the CNI plugin called Kindnet.
+It tells Kubernetes how to set up networking between pods.
+
+
+- Sets up a **bridge network** for pods.
+- Assigns IP addresses to pods.
+- Enables routing and NAT (so pods can talk to the internet or each other).
+
+In Kubernetes, DNS (Domain Name System) is a built-in service that automatically assigns DNS names to other services within the same Kubernetes cluster. This allows you to easily refer to other services by name, rather than by IP address.

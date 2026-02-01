@@ -1,0 +1,28 @@
+kubeadm --->to create cluster
+kubectl--->command line tool used to communicate with cluster through api server
+kubelet--->to create a pods
+
+Kubernetes service :
+
+pods-->deployment-->service
+
+why we need services : if the of the pod get deleted accidently or get restarted the ip address of that particular pod will get change so users are not able to access application that why we need services.
+instead of ip address user will given by service url.
+unless manually keeping n number ip address which can change any time that why service uses the concept label and selectors. if pods goes down it come up with same label and selector.
+service maintain the service discovery by keeping track of label and selector of pods.
+
+1. load balancer :
+equally distribute the incoming number of request to healthy pods so ur load get distributed and system will be highly available.
+any body in the world can access the application.
+LoadBalancer service to expose your application over the internet.
+
+
+2.cluster ip : 
+internal communication pod to pod, your application can only access inside the k8s cluster people who have access of vpc
+
+3.nodeport : 
+open port for external communication, applin can access within the organization whoever have the cluster access people who have access of cluster network
+
+4.external id :
+expose the application to outside of the k8s cluster
+

@@ -1,0 +1,16 @@
+Network Fundamentals
+OSI Model - In-depth
+TCP/IP Protocol Suite
+Internet Protocols ( HTTP, HTTPS, SSH, SMTP, ICMP, etc)
+How to analyze network packets using tools such as Wireshark
+DDOS attack and how to mitigate that
+CIDR and Subnetting Video Link
+DNS and DHCP Video Link
+Vertical V/s Horizontal Scaling
+SSL/TLS, symmetric vs asymmetric encryption and how it works : Video Link
+Reverse Proxy V/s Forward Proxy V/s load balancer
+Troubleshooting application slowness, latency, unavailability etc
+RAID
+NAS vs SAN storage
+SQL vs NoSQL
+DB Sharding, Caching etc

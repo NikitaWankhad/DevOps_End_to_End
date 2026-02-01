@@ -1,0 +1,22 @@
+Networking :
+
+when I search of google.com will get response within the sec.
+even before the your request initiated dns resolution and tcp handshake happen
+your browser first try to verify the if www.google.com is mapped to any particular ip address, DNS has the information which is records of domain name mapping  with ip address, when you search google.com your router initially search in local cache if previous your route has made request for your website, if this information not available in local cache then it goes to internet service provide and verifies this particular mapping if there  is any mapping for domain name if this mapping happen the and if this domain u tried to reach is valid only then u move to the 2nd stage which is nothing but tcp handshake if tried to sent the request but google service is the ready to accept the request, 3 ways handshake performed route tried to synk to server then server said synk acknowledged then your laptop said ackn that way we called it as 3 ways handshake
+
+7.its define what type of request most of the time we request https and http request then initial process has started it says use https based request because u have asked for it this called application in this u can passes header or u can provide the information for authentication 
+6.then data encryation because data goes to multiple routers, if your data encryted if even someone tried to hack your data they don't understand what exactly it is that why we used http which is also called formatting this layer also called as presention layer.
+5. session layer it will maintain the session if u asked or google.com and 20min later u again ask for same request it does not ask for authecation bcoz this is the sessiom 
+
+all this 3 layer happened at ur browser level
+ u does the clear cache it will ask for the authecation
+
+4. the data we are tring to upload can be 10gb what usually happen ur data is segmented and split into parts this thing called as segmentation and this happen in layer 4 along with segmentation protocal called tcp/udp also defined wether you want to use tcp or udp , data transfer along with tcp and udp protocal this called transport layer
+
+3.  path is identity to transmit the data your data goes through multiple router and hops so in layer 3 will add source ip address and destination ip address each segment and we called this data as packet and this layer is called as networking layer
+ 
+2. data has been transferring from packet to frame depending upon the medium if your using routes data coverted into packet or if u using switch data coverted into frame this layer called data link layer
+
+1. router and switches connected to optical cable the language this optical cable is understand is electronic signal and data transfer through optical cable is very fast data is converted into electronic signal called physical layer
+
+when u sending request data is transmitted through l7 to l1 and when u are at receiving end data transmitted through l1 to l7
